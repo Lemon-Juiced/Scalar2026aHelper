@@ -1,0 +1,20 @@
+{
+  "type": "integrateddynamics:mechanical_squeezer",
+  "input_item": "#c:raw_materials/iron",
+  "output_items": [
+    {
+      "tag": {
+        "tag": "c:dusts/iron",
+        "count": 1
+      }
+    },
+    {
+      "tag": {
+        "tag": "c:dusts/iron",
+        "count": 1
+      },
+      "chance": 0.75
+    }
+  ],
+  "duration": 40
+}

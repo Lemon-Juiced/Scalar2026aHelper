@@ -1,25 +1,10 @@
+# Scalar 2026a Helper
+This mod is a helper mod for the Scalar 2026alpha Modpack.  
+It provides a few QoL features and some bug fixes for the modpack, and is required for the modpack to work properly.  
+There is no reason to install this mod unless you are using the Scalar 2026alpha Modpack, and it is not recommended to use this mod with any other modpack as it may cause conflicts and issues.
 
-Installation information
-=======
+# Bug Fixes
+- Fixed Construction Sticks recipe conflict with Spears.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
-
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
-
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
-
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
-
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+# QoL Features
+- Added Raw Materials to Dusts recipes in Integrated Dynamics' Squeezer and Mechanical Squeezer.
