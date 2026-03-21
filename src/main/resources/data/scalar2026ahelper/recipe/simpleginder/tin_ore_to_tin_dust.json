@@ -1,0 +1,10 @@
+{
+  "type": "simplegrinder:grinder",
+  "cookingtime": 150,
+  "experience": 0.1,
+  "ingredient": "energizedpower:tin_ore",
+  "result": {
+    "count": 4,
+    "id": "energizedpower:tin_dust"
+  }
+}

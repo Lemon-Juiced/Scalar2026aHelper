@@ -8,3 +8,5 @@ There is no reason to install this mod unless you are using the Scalar 2026alpha
 
 # QoL Features
 - Added Raw Materials to Dusts recipes in Integrated Dynamics' Squeezer and Mechanical Squeezer.
+- Added Tin Ore to Raw Tin recipes in Integrated Dynamics' Squeezer and Mechanical Squeezer.
+- Added Tin Recipes to Simple Grinder
