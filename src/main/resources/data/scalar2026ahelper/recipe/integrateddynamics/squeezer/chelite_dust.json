@@ -1,0 +1,19 @@
+{
+  "type": "integrateddynamics:squeezer",
+  "input_item": "#c:raw_materials/chelite",
+  "output_items": [
+    {
+      "tag": {
+        "tag": "c:dusts/chelite",
+        "count": 1
+      }
+    },
+    {
+      "tag": {
+        "tag": "c:dusts/chelite",
+        "count": 1
+      },
+      "chance": 0.75
+    }
+  ]
+}
